@@ -1,5 +1,3 @@
-# README.md
-
 ![Cedar Green Logo](logo.svg "Cedar Logo")
 
 ## Welcome!
