@@ -13,6 +13,17 @@
 * [Documentation](https://docs.cedarpolicy.com/)
 * Need help? Try [Slack](https://communityinviter.com/apps/cedar-policy/cedar-policy-language)
 
+## Community Meeting
+
+The weekly, open, and recorded Cedar Community Meeting runs every Monday at 9am Pacific Time.
+
+To get subscribed:
+
+* Add the [Cedar community calendar](https://webcal.prod.itx.linuxfoundation.org/lfx/lfdAAjGSf6Po4358Kj) to your calendar. The calendar link will update. The full initial invite is visible in the [cedar-policy-general mailing list](https://lists.cncf.io/g/cedar-policy-general/message/1).
+* Join the [mailing list](https://lists.cncf.io/g/cedar-policy-general/messages).
+
+If there's a PR, issue, or RFC you'd like to discuss, or something you've built with Cedar that you'd like to show, please add it to the [agenda](https://hackmd.io/EUt2dUa7RvauiM8t7e7mcQ) before the meeting. Everyone is welcome!
+
 ## Repositories
 
 * **[cedar](https://github.com/cedar-policy/cedar)**
